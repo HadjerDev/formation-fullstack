@@ -51,3 +51,7 @@ Find a remote Full Stack Developer position in Canada.
 - Duration: 12 weeks
 - Daily training: 2 hours
 - Start date: November 30, 2026
+## Training Progress
+
+- Day 0: Development environment setup completed.
+- Day 1: Learning Git fundamentals.
