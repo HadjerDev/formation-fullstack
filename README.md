@@ -1,0 +1,53 @@
+
+# Full Stack Developer Training
+
+## About Me
+
+I am a Full Stack Web Developer based in Montreal, Canada.
+I hold a Master's degree in Software Engineering.
+
+I am updating my technical skills to return to the
+software development industry.
+
+## Current Skills
+
+- PHP
+- Laravel
+- HTML5
+- CSS3
+- Bootstrap
+- JavaScript
+- jQuery
+- MySQL
+- SQL
+
+## Learning Objectives
+
+- Git and GitHub
+- Modern PHP and Laravel
+- REST API Development
+- Modern JavaScript
+- Vue.js
+- TypeScript
+- Automated Testing
+- Docker
+- CI/CD
+- Artificial Intelligence Integration
+- Workflow Automation with n8n
+
+## Main Project
+
+PhotoStudio Manager
+
+A web application designed to manage photography
+clients, bookings, packages and invoices.
+
+## Professional Goal
+
+Find a remote Full Stack Developer position in Canada.
+
+## Training Schedule
+
+- Duration: 12 weeks
+- Daily training: 2 hours
+- Start date: November 30, 2026
