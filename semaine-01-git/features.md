@@ -13,3 +13,8 @@
 ## Package Management
 - Create photography packages
 - Update package prices
+
+## Invoice Management
+- price
+- time
+- package 
