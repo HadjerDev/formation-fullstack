@@ -1,0 +1,15 @@
+# Application Features
+
+## Client Management
+- Create client profiles
+- Update client information
+- View client history
+
+## Booking Management
+- Create bookings
+- Manage appointments
+- Update booking status
+
+## Package Management
+- Create photography packages
+- Update package prices
