@@ -55,3 +55,9 @@ Find a remote Full Stack Developer position in Canada.
 
 - Day 0: Development environment setup completed.
 - Day 1: Learning Git fundamentals.
+
+## Remote Repository
+
+- The project is now hosted on GitHub.
+- Local and remote repositories are connected.
+- GitHub will be used for version control and collaboration.
