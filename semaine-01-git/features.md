@@ -18,3 +18,11 @@
 - price
 - time
 - package 
+
+## Client Management
+
+- Create new client profiles.
+- Update client information.
+- View client history.
+- Search and filter clients.
+- Manage client contact details.
