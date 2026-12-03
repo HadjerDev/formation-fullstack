@@ -15,7 +15,7 @@
 - Update package prices
 
 ## Invoice Management
-- price
+- Fixed pricing
 - time
 - package 
 
