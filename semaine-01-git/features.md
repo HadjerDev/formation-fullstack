@@ -16,6 +16,7 @@
 
 ## Invoice Management
 - Fixed pricing
+- Hourly pricing
 - time
 - package 
 
