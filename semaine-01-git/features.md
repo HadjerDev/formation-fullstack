@@ -26,3 +26,10 @@
 - View client history.
 - Search and filter clients.
 - Manage client contact details.
+
+## Booking Management
+
+- Create new photography bookings.
+- Update booking details.
+- Cancel existing bookings.
+- View upcoming photography sessions.
