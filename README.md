@@ -69,3 +69,8 @@ Find a remote Full Stack Developer position in Canada.
 - Local changes can be committed and pushed.
 - Remote changes can be fetched and integrated.
 - GitHub facilitates team collaboration.
+
+## Project Objective
+
+PhotoStudio Manager helps photographers manage
+their clients, bookings, and invoices.
