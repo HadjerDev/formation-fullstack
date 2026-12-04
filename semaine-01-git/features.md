@@ -42,7 +42,7 @@ and manage client payments.
 
 ### Main Features
 
-- Record client payments.
+- Record client payments made by cash, credit card, or bank transfer.
 - Track outstanding balances.
 - Manage deposits.
 - View payment history.
