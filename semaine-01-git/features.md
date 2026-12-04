@@ -34,3 +34,24 @@
 - Update booking details.
 - Cancel existing bookings.
 - View upcoming photography sessions.
+
+## Payment Management
+
+This module allows photographers to track
+and manage client payments.
+
+### Main Features
+
+- Record client payments made by cash, credit card, or bank transfer.
+- Track outstanding balances.
+- Manage deposits.
+- View payment history.
+- Update payment status.
+
+### Payment Status
+
+- Pending
+- Partially paid
+- Paid
+- Refunded
+
