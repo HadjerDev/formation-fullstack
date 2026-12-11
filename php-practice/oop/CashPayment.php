@@ -1,0 +1,15 @@
+<?php
+
+declare(strict_types=1);
+require_once __DIR__ .'/PaymentMethod.php';
+
+class CashPayment implements PaymentMethod
+{
+    public function pay(float $amount): void
+    {
+        echo "The Cash payment of "
+        . $amount . " CAD " 
+        . "was successful. "
+        . PHP_EOL;
+    }
+}
