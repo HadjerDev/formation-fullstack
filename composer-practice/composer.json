@@ -1,0 +1,18 @@
+{
+    "name": "hadjerdev/composer-practice",
+    "description": "PHP practice project for learning Composer, namespaces and PSR-4 autoloading.",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "PhotoStudio\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Hadjer Khadidja Rezkallah",
+            "email": "38494058+HadjerDev@users.noreply.github.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {}
+}
