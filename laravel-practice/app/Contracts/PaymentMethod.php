@@ -1,0 +1,8 @@
+<?php
+
+namespace App\Contracts;
+
+interface PaymentMethod
+{
+    public function pay(float $amount): void;
+}
