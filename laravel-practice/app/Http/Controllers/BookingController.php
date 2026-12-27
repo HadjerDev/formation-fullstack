@@ -2,8 +2,8 @@
 
 namespace App\Http\Controllers;
 
+use App\Http\Requests\StoreBookingRequest;
 use App\Services\BookingService;
-use Illuminate\Http\Request;
 
 class BookingController extends Controller
 {
@@ -24,11 +24,11 @@ class BookingController extends Controller
         return 'Booking number: '.$id;
     }
 
-    public function store(Request $request): string
+    public function store(StoreBookingRequest $request): string
     {
-        // $amount = $request->input('amount');
-        $validated = $request->validate(['amount' => 'required|numeric|min:1']);
-        $amount = $validated['amount'];
+
+        $validatedVar = $request->validated();
+        $amount = $validatedVar['amount'];
         $this->booking->book($amount);
 
         return 'Booking processed successfully';
