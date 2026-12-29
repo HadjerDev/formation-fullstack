@@ -3,6 +3,7 @@
 namespace App\Services;
 
 use App\Contracts\PaymentMethod;
+use App\Models\booking;
 
 class BookingService
 {
@@ -18,5 +19,6 @@ class BookingService
         echo 'Booking confirmed. '
         .PHP_EOL;
         $this->payment->pay($amount);
+        booking::create(['amount' => $amount]);
     }
 }
