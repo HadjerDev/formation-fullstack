@@ -1,76 +1,73 @@
+# PhotoStudio Manager — Full Stack Development Portfolio
 
-# Full Stack Developer Training
+A hands-on PHP/Laravel portfolio documenting my professional development and the incremental implementation of a photography studio management application.
 
-## About Me
+**Status:** Work in progress — booking management prototype implemented; the complete studio management application is planned.
 
-I am a Full Stack Web Developer based in Montreal, Canada.
-I hold a Master's degree in Software Engineering.
+## About me
 
-I am updating my technical skills to return to the
-software development industry.
+I'm Hadjer Khadidja Rezkallah, a Montréal-based Backend & Full Stack Developer with a Master's degree in Software Engineering and over eight years of professional software development experience. I'm strengthening my modern PHP/Laravel skills through practical projects and structured learning.
 
-## Current Skills
+- [LinkedIn](https://www.linkedin.com/in/rezkallah-hadjer-khadidja/)
+- Open to remote development opportunities in Canada and hybrid roles in Montréal.
 
-- PHP
-- Laravel
-- HTML5
-- CSS3
-- Bootstrap
-- JavaScript
-- jQuery
-- MySQL
-- SQL
+## Project: PhotoStudio Manager
 
-## Learning Objectives
+The objective is to build a maintainable web application for photographers to manage clients, photography sessions, bookings, packages, payments and invoices. This repository currently contains the booking-management prototype and exercises that support its development.
 
-- Git and GitHub
-- Modern PHP and Laravel
-- REST API Development
-- Modern JavaScript
-- Vue.js
-- TypeScript
-- Automated Testing
-- Docker
-- CI/CD
-- Artificial Intelligence Integration
-- Workflow Automation with n8n
+### Implemented so far
 
-## Main Project
+| Area | What this repository demonstrates |
+| --- | --- |
+| PHP and OOP | Typed PHP, abstract classes, inheritance, polymorphism, interfaces and composition |
+| Software design | SOLID principles, dependency inversion, dependency injection and service abstraction |
+| Composer | PSR-4 autoloading, namespaces and project structure |
+| Laravel | Service container, service providers, MVC, controllers, Blade views and routing |
+| Booking CRUD | Listing, viewing, creating, editing and deleting bookings; confirmation and flash messages |
+| Validation | Request validation and dedicated Form Request classes |
+| Persistence | Eloquent models, migrations and CRUD operations |
+| Git workflow | Feature branches, commits, pull requests and merges |
+| Code quality | Laravel Pint and manual functional verification during development |
 
-PhotoStudio Manager
+## Repository structure
 
-A web application designed to manage photography
-clients, bookings, packages and invoices.
+| Directory | Purpose |
+| --- | --- |
+| [semaine-01-git](semaine-01-git/) | Git workflow and initial project exercises |
+| [php-practice](php-practice/) | PHP fundamentals, object-oriented design and payment abstractions |
+| [composer-practice](composer-practice/) | Composer/PSR-4 and dependency injection practice |
+| [laravel-practice](laravel-practice/) | Laravel booking application and backend development exercises |
 
-## Professional Goal
+## Technologies
 
-Find a remote Full Stack Developer position in Canada.
+PHP, Laravel 13, Composer, Eloquent ORM, SQL, Blade, Git and GitHub. The Laravel starter includes React, TypeScript and Inertia; the frontend implementation remains a future milestone. The current example environment uses SQLite; MySQL is a target database for continued development.
 
-## Training Schedule
+## Run the Laravel prototype locally
 
-- Duration: 12 weeks
-- Daily training: 2 hours
-- Start date: November 30, 2026
-## Training Progress
+Requirements: a PHP version compatible with the locked dependencies, Composer, Node.js and npm, plus SQLite support in PHP. Use a fresh local checkout for the setup below.
 
-- Day 0: Development environment setup completed.
-- Day 1: Learning Git fundamentals.
+```bash
+git clone https://github.com/HadjerDev/formation-fullstack.git
+cd formation-fullstack/laravel-practice
+php -r "file_exists('database/database.sqlite') || touch('database/database.sqlite');"
+composer setup
+composer dev
+```
 
-## Remote Repository
+Open the local development URL displayed by Laravel and navigate to `/bookings` to explore the booking interface. Do not commit the generated `.env` file or real database credentials.
 
-- The project is now hosted on GitHub.
-- Local and remote repositories are connected.
-- GitHub will be used for version control and collaboration.
+The project also provides `composer lint:check` and `composer test` scripts. The automated test suite will be expanded as the application matures; no production-readiness or complete test coverage is claimed.
 
+## Roadmap
 
-## Collaboration Workflow
+- Complete functional booking management and refine data relationships.
+- Implement client, session, package and invoice features.
+- Build REST APIs and a modern React frontend.
+- Add meaningful automated tests, Docker and CI/CD.
+- Publish screenshots and a documented demonstration once the project is ready.
 
-- Developers can clone the repository.
-- Local changes can be committed and pushed.
-- Remote changes can be fetched and integrated.
-- GitHub facilitates team collaboration.
+## Development approach
 
-## Project Objective
+This repository is intentionally incremental. I use feature branches, small commits and pull requests to document changes and consolidate professional development practices.
 
-PhotoStudio Manager helps photographers manage
-their clients, bookings, and invoices.
+Training started November 30, 2026. This is a continuing professional development portfolio, not a finished commercial application.
